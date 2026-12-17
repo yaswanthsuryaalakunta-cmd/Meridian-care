@@ -1,0 +1,165 @@
+.portal-container {
+  min-height: 100vh;
+  background: #f4f8f9;
+  color: #163344;
+  font-family: "Inter", Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+.portal-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 24px 6%;
+  background: white;
+  border-bottom: 1px solid #e2e8f0;
+  color: #087f79;
+}
+
+.portal-header h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.portal-header span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.portal-main {
+  flex: 1;
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 65px 0;
+}
+
+.portal-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.portal-tag {
+  color: #087f79;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.portal-heading h1 {
+  font-size: clamp(28px, 4vw, 42px);
+  margin: 18px 0;
+}
+
+.portal-heading p {
+  color: #64748b;
+  font-size: 17px;
+}
+
+.portal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.portal-card {
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 25px #16334408;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+
+.portal-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px #16334415;
+}
+
+.portal-icon {
+  width: 75px;
+  height: 75px;
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+}
+
+.doctor {
+  --portal-color: #2563eb;
+  --portal-light: #eff6ff;
+}
+
+.receptionist {
+  --portal-color: #087f79;
+  --portal-light: #e6f7f4;
+}
+
+.patient {
+  --portal-color: #7c3aed;
+  --portal-light: #f3e8ff;
+}
+
+.portal-icon {
+  background: var(--portal-light);
+  color: var(--portal-color);
+}
+
+.portal-card h2 {
+  margin: 25px 0 10px;
+  font-size: 23px;
+}
+
+.portal-card p {
+  color: #64748b;
+  line-height: 1.7;
+  margin-bottom: 30px;
+  flex: 1;
+}
+
+.portal-card button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--portal-color);
+  color: white;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.portal-card button:hover {
+  opacity: 0.9;
+}
+
+.portal-security {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 40px;
+  color: #64748b;
+}
+
+.portal-footer {
+  text-align: center;
+  padding: 24px;
+  color: #64748b;
+  font-size: 13px;
+  border-top: 1px solid #e2e8f0;
+}
+
+@media (max-width: 850px) {
+  .portal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portal-main {
+    padding: 35px 0;
+  }
+}
